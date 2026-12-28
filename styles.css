@@ -153,6 +153,10 @@ main {
     padding-top: 16px;
 }
 
+.seccion--compacta {
+    padding-top: 34px;
+}
+
 .seccion-titulo {
     display: flex;
     align-items: center;
@@ -1053,24 +1057,26 @@ main {
 }
 
 .fut-mini-line {
-    width: 36px;
-    height: 1.5px;
+    display: block;
+    flex-shrink: 0;
+    width: 40px;
+    height: 2px;
     margin: 2px 0;
-    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.8), transparent);
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.9), transparent);
 }
 
 .fut-club-logo {
-    width: 54px;
-    height: 54px;
+    width: 62px;
+    height: 62px;
     border-radius: 50%;
-    background-color: rgba(248, 250, 252, 0.96);
-    padding: 5px;
+    background-color: rgba(248, 250, 252, 0.98);
+    padding: 2px;
     display: flex;
     align-items: center;
     justify-content: center;
     box-shadow:
         0 4px 12px rgba(0, 0, 0, 0.45),
-        0 0 0 2px rgba(56, 189, 248, 0.45);
+        0 0 0 2px rgba(56, 189, 248, 0.5);
 }
 
 .fut-club-logo img {
@@ -1081,10 +1087,10 @@ main {
 
 .fut-photo-wrap {
     position: absolute;
-    right: 5%;
+    right: 7.5%;
     bottom: 0;
-    width: 63%;
-    height: 82%;
+    width: 59%;
+    height: 80%;
     display: flex;
     align-items: flex-end;
     justify-content: center;
