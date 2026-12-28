@@ -1121,41 +1121,20 @@ main {
     background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.8), transparent);
 }
 
-.fut-meta-row {
-    width: 92%;
-    display: grid;
-    grid-template-columns: auto 1px 1fr;
-    align-items: center;
-    gap: 12px;
-}
-
-.fut-meta-sep {
-    width: 1px;
-    height: 30px;
-    background: linear-gradient(180deg, transparent, rgba(56, 189, 248, 0.65), transparent);
-}
-
-.fut-meta-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 2px;
-}
-
-.fut-meta-label {
-    font-size: 0.62rem;
+.fut-club-label {
+    font-size: 0.64rem;
     font-weight: 700;
-    letter-spacing: 1.8px;
+    letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--primary);
+    margin-bottom: 3px;
 }
 
-.fut-meta-value {
-    font-size: 0.94rem;
+.fut-club-name {
+    font-size: 1rem;
     font-weight: 900;
-    letter-spacing: 0.2px;
+    letter-spacing: 0.3px;
     color: var(--text-light);
-    line-height: 1.2;
 }
 
 .fut-emblem {
