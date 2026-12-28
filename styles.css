@@ -118,9 +118,11 @@ main {
 }
 
 .page-hero {
-    padding: calc(var(--header-height) + 48px) 20px 36px;
+    padding: calc(var(--header-height) + 52px) 20px 40px;
     text-align: center;
-    background: linear-gradient(180deg, rgba(2, 6, 23, 0.9) 0%, var(--bg-color) 100%);
+    background:
+        radial-gradient(ellipse 65% 55% at 50% 0%, rgba(56, 189, 248, 0.16) 0%, rgba(56, 189, 248, 0.04) 45%, transparent 75%),
+        linear-gradient(180deg, rgba(2, 6, 23, 0.92) 0%, var(--bg-color) 100%);
     border-bottom: 1px solid var(--surface-border);
 }
 
@@ -226,11 +228,145 @@ main {
     color: var(--nav-bg);
 }
 
+/* === FILTROS DE BIBLIOTECA === */
+.filtros-biblioteca {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.filtro-btn {
+    background-color: rgba(2, 6, 23, 0.75);
+    color: var(--text-muted);
+    border: 1px solid var(--surface-border);
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.22s ease;
+}
+
+.filtro-btn:hover {
+    color: var(--text-light);
+    border-color: var(--surface-border-hover);
+}
+
+.filtro-btn.activo {
+    background-color: var(--primary);
+    color: var(--nav-bg);
+    border-color: var(--primary);
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.28);
+}
+
 /* === TARJETAS DE BIBLIOTECA === */
 .biblioteca-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
+    align-items: stretch;
+}
+
+.biblioteca-grid--single {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.doc-card--featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+}
+
+.doc-card--featured .doc-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.doc-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background-color: rgba(56, 189, 248, 0.06);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    transition: border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.doc-item:hover {
+    border-color: rgba(56, 189, 248, 0.45);
+    background-color: rgba(56, 189, 248, 0.1);
+}
+
+.doc-item-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-light);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.doc-item-title i {
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.doc-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.btn-doc-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-doc-action--ver {
+    color: var(--text-light);
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.btn-doc-action--ver:hover,
+.btn-doc-action--ver:focus-visible {
+    color: var(--primary);
+    border-color: var(--primary);
+    background-color: rgba(56, 189, 248, 0.12);
+}
+
+.btn-doc-action--descargar {
+    color: var(--nav-bg);
+    background-color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+.btn-doc-action--descargar:hover,
+.btn-doc-action--descargar:focus-visible {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.seccion[hidden] {
+    display: none;
 }
 
 .doc-card {
@@ -388,8 +524,22 @@ main {
         font-size: 1.85rem;
     }
 
-    .biblioteca-grid {
+    .biblioteca-grid,
+    .doc-card--featured {
         grid-template-columns: 1fr;
+    }
+
+    .doc-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .doc-item-actions {
+        justify-content: flex-end;
+    }
+
+    .btn-doc-action {
+        flex: 1;
     }
 
     .footer-inner {
