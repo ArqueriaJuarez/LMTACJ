@@ -1634,6 +1634,135 @@ main {
     color: var(--primary);
 }
 
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-social a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.footer-social a:hover,
+.footer-social a:focus-visible {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--nav-bg);
+    transform: translateY(-2px);
+}
+
+/* === CONTACTO === */
+.contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contacto-card {
+    background-color: var(--nav-bg);
+    border: 1px solid var(--surface-border);
+    border-radius: 18px;
+    padding: 30px 26px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.34);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contacto-card:hover,
+.contacto-card:focus-visible {
+    transform: translateY(-5px);
+    border-color: var(--surface-border-hover);
+    box-shadow: 0 12px 28px rgba(56, 189, 248, 0.18);
+}
+
+.contacto-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background-color: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    flex-shrink: 0;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.contacto-card:hover .contacto-icon {
+    background-color: var(--primary);
+    color: var(--nav-bg);
+    transform: scale(1.06);
+}
+
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.contacto-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--primary);
+}
+
+.contacto-info h2 {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: var(--text-light);
+    line-height: 1.25;
+}
+
+.contacto-handle {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.contacto-callout {
+    max-width: 900px;
+    margin: 32px auto 0;
+    padding: 24px 28px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(15, 41, 74, 0.65) 0%, rgba(2, 6, 23, 0.9) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.contacto-callout p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    max-width: 520px;
+    line-height: 1.6;
+}
+
 /* === RESPONSIVO === */
 @media (max-width: 768px) {
     .menu-btn {
@@ -1707,6 +1836,19 @@ main {
 
     .noticias-grid {
         grid-template-columns: 1fr;
+    }
+
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-card {
+        padding: 24px 20px;
+    }
+
+    .contacto-callout {
+        text-align: center;
+        justify-content: center;
     }
 
     .articulo-contenido {
