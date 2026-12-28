@@ -312,6 +312,40 @@
         .aliado:hover img, .aliado:focus-visible img, .aliado:hover img.solido, .aliado:focus-visible img.solido { transform: scale(1.1); filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px var(--primary)); }
         .aliado:hover span, .aliado:focus-visible span { color: var(--primary); }
         @media (max-width: 500px) { .grid-aliados { gap: 15px; } .aliado { width: calc(50% - 8px); } }
+
+        /* === ACCESO A BIBLIOTECA === */
+        .biblioteca-banner {
+            background-color: var(--nav-bg);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 16px;
+            padding: 36px 32px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+        }
+        .biblioteca-banner-info {
+            max-width: 680px;
+        }
+        .biblioteca-banner-info h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .biblioteca-banner-info p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+        @media (max-width: 768px) {
+            .biblioteca-banner {
+                text-align: center;
+                justify-content: center;
+                padding: 28px 20px;
+            }
+        }
     </style>
     <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
@@ -331,6 +365,7 @@
                 <a href="#galeria">Galería</a>
                 <a href="atletas.html">Atletas</a>
                 <a href="#clubes">Clubes</a>
+                <a href="biblioteca.html">Biblioteca</a>
             </div>
         </nav>
     </header>
@@ -398,6 +433,19 @@
                     <img src="images/Avila.png" alt="Avila Archery Club" style="width:100px; height:100px; object-fit:contain;">
                     <h3 style="margin-top:15px; color:var(--primary);">Avila Archery Club</h3>
                 </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN BIBLIOTECA -->
+    <section id="biblioteca" class="seccion">
+        <div class="contenedor">
+            <div class="biblioteca-banner">
+                <div class="biblioteca-banner-info">
+                    <h3><i class="fa-solid fa-book-open"></i> Biblioteca Oficial</h3>
+                    <p>Consulta y descarga los reglamentos de World Archery y de la LMTACJ, el anexo técnico CONADE 2026 y manuales de formación para atletas y entrenadores.</p>
+                </div>
+                <a href="biblioteca.html" class="btn-primary">Ir a la Biblioteca</a>
             </div>
         </div>
     </section>
