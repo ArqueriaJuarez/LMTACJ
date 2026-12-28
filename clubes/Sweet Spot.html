@@ -1,106 +1,117 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Spot | LMTACJ</title>
+    <meta name="description" content="Información oficial de Sweet Spot, afiliado a la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
 
-<title>Sweet Spot | Liga Municipal de Tiro con Arco</title>
-
-<meta name="description" content="Información oficial de Sweet Spot, afiliado a la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<style>
-body{
-  margin:0;
-  font-family:Arial;
-  background:#0f172a;
-  color:white;
-}
-
-header{
-  background:#020617;
-  padding:20px;
-  text-align:center;
-}
-
-section{
-  max-width:900px;
-  margin:40px auto;
-  padding:20px;
-}
-
-.club-header{
-  text-align:center;
-}
-
-.club-header img{
-  max-width:180px;
-  margin-bottom:20px;
-}
-
-.club-info{
-  background:#020617;
-  padding:25px;
-  border-radius:15px;
-  line-height:1.7;
-}
-
-.club-info h2{
-  color:#38bdf8;
-  margin-bottom:15px;
-}
-  .btn-regresar{
-  display:inline-block;
-  margin-top:30px;
-  padding:12px 25px;
-  background:#38bdf8;
-  color:#020617;
-  border-radius:8px;
-  font-weight:bold;
-  text-decoration:none;
-  transition:.3s;
-}
-
-.btn-regresar:hover{
-  background:#0ea5e9;
-}
-
-</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css?v=9">
     <link rel="icon" type="image/x-icon" href="../Logo%20Circulo.ico">
 </head>
-
 <body>
 
-<header>
-  <h1>🏹 Sweet Spot</h1>
-</header>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <img src="../Logo%20Circulo.png" alt="Logo LMTACJ">
+                <span>Arquería <b>Juárez</b></span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../noticias.html">Noticias</a>
+                <a href="../atletas.html">Atletas</a>
+                <a href="../index.html#clubes" class="activo">Clubes</a>
+                <a href="../biblioteca.html">Biblioteca</a>
+                <a href="../mision-vision.html">Nosotros</a>
+                <a href="../contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
 
-<section>
+    <main>
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Sweet <span>Spot</span></h1>
+                <p>Club afiliado a la Liga Municipal de Tiro con Arco de Ciudad Juárez.</p>
+            </div>
+        </section>
 
-<div class="club-header">
-  <img src="../images/Sweetspot.png" alt="Sweet Spot">
-</div>
+        <section class="seccion seccion--compacta">
+            <div class="contenedor">
+                <article class="club-perfil-card">
+                    <div class="club-logo-stage club-logo-stage--dark">
+                        <img src="../images/Sweetspot.png" alt="Sweet Spot">
+                    </div>
 
-<div class="club-info">
-  <h2>Información General</h2>
+                    <span class="doc-badge">Club Afiliado · LMTACJ</span>
+                    <h2>Sweet Spot</h2>
+                    <p class="club-perfil-desc">Club dedicado a la formación y desarrollo de arqueros en Ciudad Juárez.</p>
 
-  <p><strong>Descripción:</strong> Club dedicado a la formación de arqueros desde nivel inicial hasta competitivo.</p>
+                    <div class="club-pendiente">
+                        <i class="fa-solid fa-clock"></i>
+                        <p><strong>Datos de sede, horarios y contacto en actualización.</strong></p>
+                        <p>¿Te interesa entrenar con este club o quieres actualizar su información oficial? Escríbenos desde <a href="../contacto.html">Contacto</a> o a <a href="mailto:arqueriajuarez@gmail.com">arqueriajuarez@gmail.com</a>.</p>
+                    </div>
+                </article>
 
-  <p><strong>Dirección:</strong> Estadio 20 de Noviembre, Ciudad Juárez, Chihuahua.</p>
+                <div class="volver-inicio-wrap">
+                    <a href="../index.html#clubes" class="btn-volver-inicio">
+                        <span class="btn-volver-icon" aria-hidden="true">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </span>
+                        <span>Volver a Clubes</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-  <p><strong>Días y horarios:</strong>  
-  Lunes, miércoles y viernes de 5:00 pm a 8:00 pm.</p>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../mision-vision.html">Misión y Visión</a>
+                <a href="../biblioteca.html">Biblioteca</a>
+                <a href="../registro.html">Registro</a>
+                <a href="../contacto.html">Contacto</a>
+                <a href="../terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+            <div class="footer-social" aria-label="Redes sociales">
+                <a href="https://www.facebook.com/arqueriadejuarez" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/arqueriajuarez/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://x.com/ArqueriaJuarez" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="mailto:arqueriajuarez@gmail.com" aria-label="Correo electrónico">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
 
-  <p><strong>Presidente del club:</strong> Juan Pérez</p>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
 
-  <p><strong>Teléfono:</strong> 656 123 4567</p>
-
-  <p><strong>Email:</strong> sweetspot@email.com</p>
-</div>
-
-</section>
-<a href="../index.html" class="btn-regresar">
-  ⬅ Regresar al inicio
-</a>
+        if (menuBtn && navLinks) {
+            menuBtn.addEventListener('click', () => {
+                const abierto = navLinks.classList.toggle('activo');
+                menuBtn.setAttribute('aria-expanded', abierto);
+            });
+        }
+    </script>
 </body>
 </html>
