@@ -571,6 +571,32 @@
         .footer-links a:hover {
             color: var(--primary);
         }
+        .footer-social {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.24);
+            color: var(--text-muted);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.25s ease;
+        }
+        .footer-social a:hover,
+        .footer-social a:focus-visible {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            color: var(--nav-bg);
+            transform: translateY(-2px);
+        }
         @media (max-width: 768px) {
             .footer-inner {
                 flex-direction: column;
@@ -596,11 +622,11 @@
             <div class="nav-links">
                 <a href="#inicio">Inicio</a>
                 <a href="#noticias">Noticias</a>
-                <a href="#galeria">Galería</a>
                 <a href="atletas.html">Atletas</a>
                 <a href="#clubes">Clubes</a>
                 <a href="biblioteca.html">Biblioteca</a>
                 <a href="mision-vision.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
             </div>
         </nav>
     </header>
@@ -738,7 +764,22 @@
                 <a href="mision-vision.html">Misión y Visión</a>
                 <a href="biblioteca.html">Biblioteca</a>
                 <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
                 <a href="terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+            <div class="footer-social" aria-label="Redes sociales">
+                <a href="https://www.facebook.com/arqueriadejuarez" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/arqueriajuarez/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://x.com/ArqueriaJuarez" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="mailto:arqueriajuarez@gmail.com" aria-label="Correo electrónico">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
             </div>
         </div>
     </footer>
