@@ -1,186 +1,189 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Biblioteca | Liga Municipal de Tiro con Arco de Ciudad Juárez</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Biblioteca oficial de la Liga Municipal de Tiro con Arco de Ciudad Juárez. Reglamentos, anexos técnicos, libros y documentos oficiales.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca | LMTACJ</title>
+    <meta name="description" content="Biblioteca oficial de la Liga Municipal de Tiro con Arco de Ciudad Juárez. Reglamentos, anexos técnicos, libros y manuales.">
 
-<style>
-body{
-  margin:0;
-  font-family:Arial;
-  background:#0f172a;
-  color:white;
-}
-
-header{
-  background:#020617;
-  padding:20px;
-  text-align:center;
-}
-
-nav a{
-  color:#38bdf8;
-  margin:10px;
-  text-decoration:none;
-  font-weight:bold;
-}
-
-section{
-  padding:40px;
-  max-width:1000px;
-  margin:auto;
-}
-
-.biblioteca-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:20px;
-}
-
-.doc-card{
-  background:#020617;
-  padding:20px;
-  border-radius:12px;
-  box-shadow:0 0 10px rgba(0,0,0,.5);
-  transition:.3s;
-}
-
-.doc-card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 0 18px rgba(56,189,248,.6);
-}
-
-.doc-card h3{
-  color:#38bdf8;
-  margin-bottom:10px;
-}
-
-.doc-card a{
-  display:inline-block;
-  margin-top:10px;
-  padding:10px 15px;
-  background:#38bdf8;
-  color:#020617;
-  border-radius:6px;
-  text-decoration:none;
-  font-weight:bold;
-}
-
-footer{
-  background:#020617;
-  padding:20px;
-  text-align:center;
-}
-  .doc-card a{
-  display:block;
-  margin-top:10px;
-  text-align:center;
-}
-</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
-
 <body>
 
-<header>
-  <h1>📚 Biblioteca</h1>
-  <nav>
-    <a href="index.html">Inicio</a>
-    <a href="biblioteca.html">Biblioteca</a>
-  </nav>
-</header>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Logo%20Circulo.png" alt="Logo LMTACJ">
+                <span>Arquería <b>Juárez</b></span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="noticias.html">Noticias</a>
+                <a href="atletas.html">Atletas</a>
+                <a href="index.html#clubes">Clubes</a>
+                <a href="biblioteca.html" class="activo">Biblioteca</a>
+                <a href="mision-vision.html">Nosotros</a>
+            </div>
+        </nav>
+    </header>
 
-<section>
-  <h2>📘 Reglamentos</h2>
+    <main>
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Biblioteca <span>Oficial</span></h1>
+                <p>Consulta y descarga reglamentos vigentes, anexos técnicos, libros y manuales de entrenamiento para atletas, entrenadores y jueces.</p>
+            </div>
+        </section>
 
-  <div class="biblioteca-grid">
+        <section class="seccion">
+            <div class="contenedor">
+                <h2 class="seccion-titulo">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    Reglamentos
+                </h2>
 
-    <div class="doc-card">
-  <h3>Reglamento World Archery</h3>
+                <div class="biblioteca-grid">
+                    <article class="doc-card">
+                        <div class="doc-card-header">
+                            <span class="doc-badge">Internacional</span>
+                        </div>
+                        <h3>Reglamento World Archery</h3>
+                        <p>Reglamentos oficiales de World Archery divididos por libros.</p>
+                        <div class="doc-links">
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1I-qAkaSB4pgcfF15g4CSJFIKhRzVNujd" target="_blank" rel="noopener noreferrer">
+                                <span>Libro 1 – Constitución y Procedimientos</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1-JQ9enrVop8OBrizDfUABiQbWFwtInvs" target="_blank" rel="noopener noreferrer">
+                                <span>Libro 2 – Eventos</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1mrhETWAuzWdQXoL8oyIZkLW-8vj51Ari" target="_blank" rel="noopener noreferrer">
+                                <span>Libro 3 – Aire libre y sala</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1XdayCmX-ZwOuZtOBHY5aAulAK06eCDCq" target="_blank" rel="noopener noreferrer">
+                                <span>Libro 4 – Tiro de campo y 3D</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </article>
 
-  <p>
-    Reglamentos oficiales de World Archery divididos por libros.
-  </p>
+                    <article class="doc-card">
+                        <div class="doc-card-header">
+                            <span class="doc-badge">Municipal</span>
+                        </div>
+                        <h3>Reglamento LMTACJ</h3>
+                        <p>Normativa y lineamientos vigentes para las actividades y competencias de la Liga Municipal.</p>
+                        <div class="doc-links">
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=125yb46DAdZXEcJ5qs3QKFvGJvNpi_oJM" target="_blank" rel="noopener noreferrer">
+                                <span>Reglamento LMTACJ</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-  <a href="https://drive.google.com/uc?export=download&id=1I-qAkaSB4pgcfF15g4CSJFIKhRzVNujd" target="_blank">
-    ⬇ Libro 1 – Constitución y Procedimientos
-  </a>
+        <section class="seccion">
+            <div class="contenedor">
+                <h2 class="seccion-titulo">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    Anexos Técnicos
+                </h2>
 
-  <a href="https://drive.google.com/uc?export=download&id=1-JQ9enrVop8OBrizDfUABiQbWFwtInvs" target="_blank">
-    ⬇ Libro 2 – Eventos
-  </a>
+                <div class="biblioteca-grid">
+                    <article class="doc-card">
+                        <div class="doc-card-header">
+                            <span class="doc-badge">2026</span>
+                        </div>
+                        <h3>Anexo Técnico CONADE 2026</h3>
+                        <p>Especificaciones técnicas oficiales para la temporada 2026.</p>
+                        <div class="doc-links">
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1ZkI9BiMJ-o6saBmaUF30dF7-U-Udh071" target="_blank" rel="noopener noreferrer">
+                                <span>Anexo Técnico CONADE 2026</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-  <a href="https://drive.google.com/uc?export=download&id=1mrhETWAuzWdQXoL8oyIZkLW-8vj51Ari" target="_blank">
-    ⬇ Libro 3 – Aire libre y sala
-  </a>
+        <section class="seccion">
+            <div class="contenedor">
+                <h2 class="seccion-titulo">
+                    <i class="fa-solid fa-book-open"></i>
+                    Varios Libros y Manuales
+                </h2>
 
-  <a href="https://drive.google.com/uc?export=download&id=1XdayCmX-ZwOuZtOBHY5aAulAK06eCDCq" target="_blank">
-    ⬇ Libro 4 – Tiro de Campo y 3D
-  </a>
-</div>
+                <div class="biblioteca-grid">
+                    <article class="doc-card">
+                        <div class="doc-card-header">
+                            <span class="doc-badge">Formación</span>
+                        </div>
+                        <h3>Material de apoyo</h3>
+                        <p>Libros y manuales de consulta para iniciación, práctica y entrenamiento.</p>
+                        <div class="doc-links">
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1UnJ4CiRJrv8VGx978pQcoRMlKsvOBCly" target="_blank" rel="noopener noreferrer">
+                                <span>Manual de iniciación</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1fj8xDfZWbpfs4dNC3fA0tVm-fBlJe5zd" target="_blank" rel="noopener noreferrer">
+                                <span>Tiro con Arco SEP</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1zXVYZufezPsMtYJWTtQL1AQ-F8fhOmax" target="_blank" rel="noopener noreferrer">
+                                <span>Manual de tiro del debutante FITA</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1GFeqXQ-lD5j3EjcvuyYLN_jhConXrxfd" target="_blank" rel="noopener noreferrer">
+                                <span>Manual para entrenadores</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
 
-    <div class="doc-card">
-      <h3>Reglamento LMTACJ </h3>
-      <p>Normativa vigente para competencias nacionales.</p>
-        <a href="https://drive.google.com/uc?export=download&id=125yb46DAdZXEcJ5qs3QKFvGJvNpi_oJM" target="_blank">
-        ⬇ Reglamento LMTACJ
-      </a>
-    </div>
+                <div class="biblioteca-nota">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>Los documentos se descargan desde Google Drive en una pestaña nueva. Si algún enlace falla o necesitas un documento adicional, escríbenos a <a href="mailto:arqueriajuarez@gmail.com">arqueriajuarez@gmail.com</a>.</p>
+                </div>
+            </div>
+        </section>
+    </main>
 
-  </div>
-</section>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="mision-vision.html">Misión y Visión</a>
+                <a href="registro.html">Registro</a>
+                <a href="terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </footer>
 
-<section>
-  <h2>📗 Anexos Técnicos</h2>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
 
-  <div class="biblioteca-grid">
-
-    <div class="doc-card">
-      <h3>Anexo Técnico CONADE 2026</h3>
-      <p>Especificaciones técnicas oficiales.</p>
-      <a href="https://drive.google.com/uc?export=download&id=1ZkI9BiMJ-o6saBmaUF30dF7-U-Udh071" target="_blank">
-        ⬇ Anexo Técnico 2026 CONADE
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<section>
-  <h2>📕 Varion Libros y Manuales</h2>
-
-  <div class="biblioteca-grid">
-
-    <div class="doc-card">
-      <h3>Diversos documentos</h3>
-      <p>Documentos recolectados en la web.</p>
-  <a href="https://drive.google.com/uc?export=download&id=1UnJ4CiRJrv8VGx978pQcoRMlKsvOBCly" target="_blank">
-    ⬇ Manual de iniciación
-  </a>
-
-  <a href="https://drive.google.com/uc?export=download&id=1fj8xDfZWbpfs4dNC3fA0tVm-fBlJe5zd" target="_blank">
-    ⬇ Tiro con Arco SEP
-  </a>
-
-  <a href="https://drive.google.com/uc?export=download&id=1zXVYZufezPsMtYJWTtQL1AQ-F8fhOmax" target="_blank">
-    ⬇ Manual de tiro del debutante FITA
-  </a>
-
-  <a href="https://drive.google.com/uc?export=download&id=1GFeqXQ-lD5j3EjcvuyYLN_jhConXrxfd" target="_blank">
-    ⬇ Manual entrenadores
-  </a>
-</div>
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<footer>
-  <p>© Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
-</footer>
-
+        if (menuBtn && navLinks) {
+            menuBtn.addEventListener('click', () => {
+                const abierto = navLinks.classList.toggle('activo');
+                menuBtn.setAttribute('aria-expanded', abierto);
+            });
+        }
+    </script>
 </body>
 </html>
