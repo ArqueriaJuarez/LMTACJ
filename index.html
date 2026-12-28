@@ -300,6 +300,14 @@
             .nav-links { display: none; flex-direction: column; width: 100%; position: absolute; top: 100%; left: 0; background-color: var(--nav-bg); padding: 20px 0; text-align: center; border-bottom: 1px solid var(--primary); }
             .nav-links.activo { display: flex; }
         }
+        /* === ALIADOS === */
+        .grid-aliados { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+        .aliado { width: 220px; padding: 20px; border-radius: 15px; background: #fff; text-align: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .aliado img { width: 100%; height: 110px; object-fit: contain; transition: transform 0.3s ease; }
+        .aliado span { display: block; margin-top: 12px; color: var(--nav-bg); font-weight: 700; font-size: 0.85rem; }
+        .aliado:hover, .aliado:focus-visible { transform: translateY(-10px); box-shadow: 0 0 25px var(--primary), 0 0 0 3px var(--primary); }
+        .aliado:hover img, .aliado:focus-visible img { transform: scale(1.1); }
+        @media (max-width: 500px) { .grid-aliados { gap: 15px; } .aliado { width: calc(50% - 8px); padding: 12px; } .aliado img { height: 80px; } }
     </style>
     <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
@@ -386,6 +394,32 @@
                     <img src="images/Avila.png" alt="Avila Archery Club" style="width:100px; height:100px; object-fit:contain;">
                     <h3 style="margin-top:15px; color:var(--primary);">Avila Archery Club</h3>
                 </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN ALIADOS -->
+    <section id="aliados" class="seccion">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Aliados y <span>Enlaces de Interés</span></h2>
+            <p class="subtitulo-seccion">Haz clic en un logo para visitar su página.</p>
+            <div class="grid-aliados">
+                <a class="aliado" href="https://ianseo.net/" target="_blank" rel="noopener noreferrer">
+                    <img src="images/aliados/ianseo.png" alt="Ianseo" loading="lazy">
+                    <span>Resultados de competencias</span>
+                </a>
+                <a class="aliado" href="https://worldarcherymexico.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="images/aliados/world-archery-mexico.png" alt="World Archery México" loading="lazy">
+                    <span>World Archery México</span>
+                </a>
+                <a class="aliado" href="https://deportecdjuarez.gob.mx/" target="_blank" rel="noopener noreferrer">
+                    <img src="images/aliados/imdej-web.png" alt="IMDEJ Ciudad Juárez" loading="lazy">
+                    <span>IMDEJ Juárez</span>
+                </a>
+                <a class="aliado" href="https://www.gob.mx/conade" target="_blank" rel="noopener noreferrer">
+                    <img src="images/aliados/conade.png" alt="CONADE" loading="lazy">
+                    <span>CONADE</span>
+                </a>
             </div>
         </div>
     </section>
