@@ -502,6 +502,48 @@ main {
     transform: translateY(-2px);
 }
 
+.volver-inicio-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.btn-volver-inicio {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    background-color: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: var(--primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-volver-inicio i {
+    transition: transform 0.25s ease;
+}
+
+.btn-volver-inicio:hover,
+.btn-volver-inicio:focus-visible {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--nav-bg);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.32);
+}
+
+.btn-volver-inicio:hover i,
+.btn-volver-inicio:focus-visible i {
+    transform: translateX(-4px);
+}
+
 .doc-card {
     background-color: var(--nav-bg);
     border: 1px solid var(--surface-border);
