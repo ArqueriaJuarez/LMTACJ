@@ -1,153 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <style>
-    .btn-regresar{
-      background:#020617;
-      color:#38bdf8;
-      border:2px solid #38bdf8;
-      padding:12px 25px;
-      border-radius:10px;
-      font-weight:bold;
-      cursor:pointer;
-      transition:.3s;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Atleta | LMTACJ</title>
+    <meta name="description" content="Formulario de afiliación a la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
 
-    .btn-regresar:hover{
-      background:#38bdf8;
-      color:#020617;
-    }
-    .modal {
-  display: none;
-  position: fixed;
-  z-index: 9999;
-  inset: 0;
-  background: rgba(0,0,0,.6);
-}
-
-.modal-contenido {
-  background: #fff;
-  margin: 8% auto;
-  padding: 20px;
-  max-width: 520px;
-  width: 90%;
-  border-radius: 12px;
-  position: relative;
-}
-
-.modal-texto {
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.modal-texto a {
-  color: #0b5ed7;
-  font-weight: bold;
-  text-decoration: underline;
-}
-
-.cerrar {
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-.btn-aceptar {
-  width: 100%;
-  margin-top: 15px;
-  background: #0b5ed7;
-  color: #fff;
-  border: none;
-  padding: 12px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.btn-aceptar:hover {
-  background: #084298;
-}
-
-@media (max-width: 600px) {
-  .modal-contenido {
-    margin: 20% auto;
-  }
-}
-  </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
-<meta charset="UTF-8">
-<title>Registro de Atleta</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-
 <body>
 
- <iframe id="JotFormIFrame-260406023951045" title="Afiliación a la Liga Municipal de Tiro con Arco" onload="window.parent.scrollTo(0,0)" allowtransparency="true" allow="geolocation; microphone; camera; fullscreen; payment" src="https://form.jotform.com/260406023951045" frameborder="0" style="min-width:100%;max-width:100%;height:539px;border:none;" scrolling="no" > </iframe> <script src='https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js'></script> <script>window.jotformEmbedHandler("iframe[id='JotFormIFrame-260406023951045']", "https://form.jotform.com/")</script> 
-<div style="text-align:center; margin:40px 0;">
-  <a href="/LMTACJ/">
-  <button class="btn-regresar">⬅ Regresar al inicio</button>
-  </a>
-</div>
-  <div id="modalTerminos" class="modal">
-  <div class="modal-contenido">
-    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Logo%20Circulo.png" alt="Logo LMTACJ">
+                <span>Arquería <b>Juárez</b></span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="noticias.html">Noticias</a>
+                <a href="atletas.html">Atletas</a>
+                <a href="index.html#clubes">Clubes</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="mision-vision.html">Nosotros</a>
+            </div>
+        </nav>
+    </header>
 
-    <h2>Términos y Condiciones</h2>
+    <main>
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Registro de <span>Atleta</span></h1>
+                <p>Completa el formulario oficial de afiliación a la Liga Municipal de Tiro con Arco de Ciudad Juárez.</p>
+            </div>
+        </section>
 
-    <div class="modal-texto">
-      <p>
-        Para continuar con tu registro en la
-        <strong>Liga Municipal de Tiro con Arco de Ciudad Juárez</strong>,
-        es necesario que leas y aceptes nuestros Términos y Condiciones.
-      </p>
+        <section class="seccion">
+            <div class="contenedor">
+                <div class="registro-wrap">
+                    <div class="registro-aviso">
+                        <i class="fa-solid fa-circle-info"></i>
+                        <p>
+                            Antes de enviar tu solicitud, te invitamos a leer nuestros <a href="terminos-y-condiciones.html" target="_blank" rel="noopener noreferrer">Términos y Condiciones y Aviso de Privacidad</a>. En caso de atletas menores de edad, el registro debe realizarse con autorización de padre, madre o tutor legal.
+                        </p>
+                    </div>
 
-      <p>
-        Estos regulan el uso de tus datos personales, el proceso de registro
-        y la participación en actividades oficiales.
-      </p>
+                    <div class="form-card">
+                        <iframe
+                            id="JotFormIFrame-260406023951045"
+                            title="Afiliación a la Liga Municipal de Tiro con Arco"
+                            onload="window.parent.scrollTo(0,0)"
+                            allowtransparency="true"
+                            allow="geolocation; microphone; camera; fullscreen; payment"
+                            src="https://form.jotform.com/260406023951045"
+                            frameborder="0"
+                            style="min-width:100%;max-width:100%;height:539px;border:none;display:block;"
+                            scrolling="no"
+                        ></iframe>
+                    </div>
+                </div>
 
-      <p>
-        👉 Puedes consultar el documento completo aquí:
-      </p>
+                <div class="volver-inicio-wrap">
+                    <a href="index.html" class="btn-volver-inicio">
+                        <span class="btn-volver-icon" aria-hidden="true">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </span>
+                        <span>Volver al inicio</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-      <p>
-        <a href="terminos-y-condiciones.html" target="_blank">
-          Leer Términos y Condiciones completos
-        </a>
-      </p>
-    </div>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="mision-vision.html">Misión y Visión</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </footer>
 
-    <button class="btn-aceptar" onclick="aceptarTerminos()">
-      He leído y acepto
-    </button>
-  </div>
-</div>
-  <script>
-  let terminosAceptados = false;
+    <script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+    <script>
+        window.jotformEmbedHandler("iframe[id='JotFormIFrame-260406023951045']", "https://form.jotform.com/");
 
-  function abrirModal() {
-    document.getElementById("modalTerminos").style.display = "block";
-  }
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
 
-  function cerrarModal() {
-    document.getElementById("modalTerminos").style.display = "none";
-  }
-
-  function aceptarTerminos() {
-    terminosAceptados = true;
-    document.getElementById("checkTerminos").checked = true;
-    cerrarModal();
-  }
-
-  function validarRegistro() {
-    if (!terminosAceptados) {
-      abrirModal();
-      return false;
-    }
-    return true;
-  }
-</script>
+        if (menuBtn && navLinks) {
+            menuBtn.addEventListener('click', () => {
+                const abierto = navLinks.classList.toggle('activo');
+                menuBtn.setAttribute('aria-expanded', abierto);
+            });
+        }
+    </script>
 </body>
 </html>
