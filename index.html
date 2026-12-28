@@ -346,6 +346,51 @@
                 padding: 28px 20px;
             }
         }
+
+        /* === FOOTER === */
+        .site-footer {
+            background-color: var(--nav-bg);
+            border-top: 1px solid rgba(56, 189, 248, 0.14);
+            padding: 32px 20px;
+            margin-top: 40px;
+        }
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+        .footer-copy {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 700;
+            transition: color 0.25s ease;
+        }
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+        @media (max-width: 768px) {
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-links {
+                justify-content: center;
+            }
+        }
     </style>
     <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
@@ -475,6 +520,19 @@
             </div>
         </div>
     </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="mision-vision.html">Misión y Visión</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="registro.html">Registro</a>
+                <a href="terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </footer>
 
     <!-- Scripts y cierre del cuerpo de la página -->
     <script defer src="script.js"></script>
