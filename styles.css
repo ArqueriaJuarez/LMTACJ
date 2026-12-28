@@ -573,6 +573,154 @@ main {
     transform: translateX(-2px);
 }
 
+/* === DOCUMENTO LEGAL (TÉRMINOS Y PRIVACIDAD) === */
+.legal-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--nav-bg);
+    border: 1px solid var(--surface-border);
+    border-radius: 18px;
+    padding: 40px 38px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.legal-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--primary);
+    background-color: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+.legal-bloque {
+    padding-top: 22px;
+    border-top: 1px solid var(--surface-border);
+}
+
+.legal-bloque:first-of-type {
+    padding-top: 0;
+    border-top: none;
+}
+
+.legal-bloque h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.legal-bloque p {
+    color: var(--text-muted);
+    font-size: 0.96rem;
+    line-height: 1.75;
+    margin-bottom: 10px;
+}
+
+.legal-bloque p:last-child {
+    margin-bottom: 0;
+}
+
+.legal-bloque ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.legal-bloque li {
+    position: relative;
+    padding-left: 20px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.legal-bloque li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--primary);
+}
+
+.legal-bloque strong {
+    color: var(--text-light);
+}
+
+.legal-bloque a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.legal-bloque a:hover {
+    text-decoration: underline;
+}
+
+/* === REGISTRO === */
+.registro-wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.registro-aviso {
+    background-color: rgba(2, 6, 23, 0.72);
+    border: 1px solid var(--surface-border);
+    border-radius: 14px;
+    padding: 16px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.registro-aviso i {
+    color: var(--primary);
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.registro-aviso a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.registro-aviso a:hover {
+    text-decoration: underline;
+}
+
+.form-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
 .doc-card {
     background-color: var(--nav-bg);
     border: 1px solid var(--surface-border);
@@ -740,6 +888,10 @@ main {
 
     .mv-card {
         padding: 28px 22px;
+    }
+
+    .legal-card {
+        padding: 26px 20px;
     }
 
     .doc-item {
