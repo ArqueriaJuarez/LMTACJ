@@ -3,81 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>José Felipe Cerecedo | LMTACJ</title>
+    <title>José Felipe Cerecedo | Atletas LMTACJ</title>
+    <meta name="description" content="Ficha deportiva y principales logros de José Felipe Cerecedo, arquero afiliado a la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --nav-bg: #020617;
-            --primary: #38bdf8;
-            --text-light: #f8fafc;
-            --text-muted: #94a3b8;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
-        body { background-color: var(--bg-color); color: var(--text-light); padding-bottom: 40px; }
-        
-        .navbar { background-color: var(--nav-bg); padding: 15px 5%; border-bottom: 1px solid rgba(56,189,248,0.2); text-align: left; }
-        .btn-volver { color: var(--primary); text-decoration: none; font-weight: 700; font-size: 1rem; }
-        
-        .ficha-contenedor { max-width: 900px; margin: 40px auto; padding: 30px; background: var(--nav-bg); border-radius: 15px; border: 1px solid rgba(56,189,248,0.2); }
-        .perfil-header { display: flex; flex-wrap: wrap; gap: 30px; align-items: center; margin-bottom: 30px; }
-        .perfil-img { width: 150px; height: 150px; border-radius: 50%; border: 3px solid var(--primary); object-fit: cover; }
-        .perfil-info h1 { font-size: 2.2rem; color: var(--primary); margin-bottom: 15px; }
-        .perfil-datos p { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 8px; }
-        .perfil-datos strong { color: var(--text-light); }
-        
-        .seccion-datos { margin-bottom: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); }
-        .seccion-datos h2 { color: var(--primary); font-size: 1.5rem; margin-bottom: 20px; }
-        
-        .lista-logros { list-style: none; }
-        .lista-logros li { margin-bottom: 12px; padding-left: 30px; position: relative; font-size: 1.05rem; color: var(--text-light); }
-        .lista-logros li::before { content: "🏆"; position: absolute; left: 0; font-size: 1.2rem; }
-        
-        .galeria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
-        .galeria-grid img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; border: 1px solid rgba(56,189,248,0.2); transition: transform 0.3s ease; }
-        .galeria-grid img:hover { transform: scale(1.05); }
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
     <link rel="icon" type="image/x-icon" href="../Logo%20Circulo.ico">
 </head>
 <body>
-    <nav class="navbar">
-        <a href="../index.html" class="btn-volver">← Volver a Inicio</a>
-    </nav>
 
-    <div class="ficha-contenedor">
-        <div class="perfil-header">
-            <!-- Sustituye la URL con el enlace directo de Postimages de la foto de perfil -->
-            <img src="URL_FOTO_PERFIL_AQUI" alt="José Felipe Cerecedo" class="perfil-img">
-            <div class="perfil-info">
-                <h1>José Felipe Cerecedo</h1>
-                <div class="perfil-datos">
-                    <p><strong>Edad:</strong> 15 años</p>
-                    <p><strong>Fecha de Nacimiento:</strong> 26 de Novimebre de 2010</p>
-                    <p><strong>Club:</strong> MiKA Archery Club</p>
-                    <p><strong>Escuela:</strong> COBACH 5</p>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <img src="../Logo%20Circulo.png" alt="Logo LMTACJ">
+                <span>Arquería <b>Juárez</b></span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../noticias.html">Noticias</a>
+                <a href="../atletas.html" class="activo">Atletas</a>
+                <a href="../index.html#clubes">Clubes</a>
+                <a href="../biblioteca.html">Biblioteca</a>
+                <a href="../mision-vision.html">Nosotros</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Ficha de <span>Atleta</span></h1>
+                <p>Perfil deportivo y principales logros registrados en la Liga Municipal de Tiro con Arco de Ciudad Juárez.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <article class="ficha-card">
+                    <div class="perfil-header">
+                        <img src="../images/atletas/josefelipe.jpeg" alt="José Felipe Cerecedo" class="perfil-img">
+                        <div class="perfil-info">
+                            <span class="atleta-club">MiKA Archery Club</span>
+                            <h1>José Felipe Cerecedo</h1>
+                            <div class="perfil-datos">
+                                <p><strong>Edad:</strong> 16 años</p>
+                                <p><strong>Fecha de nacimiento:</strong> 26 de noviembre de 2010</p>
+                                <p><strong>Club:</strong> MiKA Archery Club</p>
+                                <p><strong>Escuela:</strong> COBACH 5</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ficha-seccion">
+                        <h2><i class="fa-solid fa-trophy"></i> Principales Logros</h2>
+                        <ul class="lista-logros">
+                            <li>
+                                <i class="fa-solid fa-medal"></i>
+                                <span>Medalla de Bronce por equipos – Panamericano Medellín, Colombia 2026</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-medal"></i>
+                                <span>Medalla de Bronce – Olimpiada Nacional CONADE 2026</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-medal"></i>
+                                <span>Medalla de Oro – Campeón Nacional Copa Presidente 2026</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-bullseye"></i>
+                                <span>Récord Personal: 671 puntos – Campeonato Nacional Nuevos Valores 2025</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="ficha-seccion">
+                        <h2><i class="fa-solid fa-camera"></i> Galería en el Campo</h2>
+                        <div class="ficha-galeria-prox">
+                            <i class="fa-regular fa-images"></i>
+                            <p>Próximamente agregaremos fotografías de competencia y premiaciones.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="volver-inicio-wrap">
+                    <a href="../atletas.html" class="btn-volver-inicio">
+                        <span class="btn-volver-icon" aria-hidden="true">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </span>
+                        <span>Volver a Atletas</span>
+                    </a>
                 </div>
             </div>
-        </div>
+        </section>
+    </main>
 
-        <div class="seccion-datos">
-            <h2>Principales Logros</h2>
-            <ul class="lista-logros">
-                <li>Medalla de Bornce por equipos - Panamericano Medellin, Colombia 2026</li>
-                <li>Medalla de Bronce Olimpiada Nacional CONADE 2026</li>
-                <li>Medalla de Oro Campeón Nacional Copa presidente 2026</li>
-                <li>Récord Personal: 671 puntos Campeonato Nacional Nuevos Valores 2025</li>
-            </ul>
-        </div>
-
-        <div class="seccion-datos">
-            <h2>Galería en el Campo</h2>
-            <div class="galeria-grid">
-                <!-- Sustituye estas URLs con las fotos de acción del arquero -->
-                <img src="URL_FOTO_1_AQUI" alt="José tirando en campo">
-                <img src="URL_FOTO_2_AQUI" alt="Premiación">
-                <img src="URL_FOTO_3_AQUI" alt="José con su equipo">
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../mision-vision.html">Misión y Visión</a>
+                <a href="../biblioteca.html">Biblioteca</a>
+                <a href="../registro.html">Registro</a>
+                <a href="../terminos-y-condiciones.html">Aviso de Privacidad</a>
             </div>
         </div>
-    </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        if (menuBtn && navLinks) {
+            menuBtn.addEventListener('click', () => {
+                const abierto = navLinks.classList.toggle('activo');
+                menuBtn.setAttribute('aria-expanded', abierto);
+            });
+        }
+    </script>
 </body>
 </html>
