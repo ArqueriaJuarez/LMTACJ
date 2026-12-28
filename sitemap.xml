@@ -12,12 +12,82 @@
   </url>
 
   <url>
-    <loc>https://arqueriajuarez.github.io/LMTACJ/atletas.html</loc>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/noticias.html</loc>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/noticias/coahuila-sede-conade-2027.html</loc>
     <priority>0.80</priority>
   </url>
 
   <url>
-    <loc>https://arqueriajuarez.github.io/LMTACJ/galerias/</loc>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/atletas.html</loc>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/fichas/atleta-jose-felipe-cerecedo.html</loc>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/biblioteca.html</loc>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/mision-vision.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/registro.html</loc>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/contacto.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/terminos-y-condiciones.html</loc>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/Avila.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/Club%20Compadres.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/EEDITA.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/Igeneration.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/Kokopelli.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/MiKA%20Archery%20Club.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/clubes/Sweet%20Spot.html</loc>
     <priority>0.70</priority>
   </url>
 
