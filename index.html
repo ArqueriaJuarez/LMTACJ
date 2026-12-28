@@ -347,6 +347,195 @@
             }
         }
 
+        /* === CARRUSEL DE NOTICIAS === */
+        .carousel-wrap {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+        .carousel {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 18px;
+            overflow: hidden;
+            background-color: var(--nav-bg);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+        }
+        .carousel-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .slide {
+            position: relative;
+            min-width: 100%;
+            height: 100%;
+            display: block;
+            text-decoration: none;
+            color: var(--text-light);
+            overflow: hidden;
+        }
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .slide:hover img {
+            transform: scale(1.03);
+        }
+        .slide--graphic {
+            background:
+                radial-gradient(ellipse 65% 65% at 85% 25%, rgba(56, 189, 248, 0.25) 0%, transparent 65%),
+                linear-gradient(135deg, #0b1f3a 0%, #020617 75%);
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        .slide-graphic-icon {
+            position: absolute;
+            right: 8%;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: clamp(5rem, 16vw, 11rem);
+            color: rgba(56, 189, 248, 0.14);
+            pointer-events: none;
+        }
+        .slide-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(2, 6, 23, 0.08) 0%, rgba(2, 6, 23, 0.35) 48%, rgba(2, 6, 23, 0.92) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 36px 40px 44px;
+            gap: 8px;
+        }
+        .slide--graphic .slide-overlay {
+            background: none;
+            justify-content: center;
+            max-width: 72%;
+            padding: 40px 56px;
+        }
+        .slide-badge {
+            align-self: flex-start;
+            background-color: var(--primary);
+            color: var(--nav-bg);
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+        }
+        .slide-overlay h3 {
+            font-size: clamp(1.2rem, 3vw, 1.9rem);
+            font-weight: 900;
+            line-height: 1.2;
+            color: var(--text-light);
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+        }
+        .slide-overlay p {
+            font-size: clamp(0.86rem, 1.8vw, 1rem);
+            color: #e2e8f0;
+            max-width: 660px;
+            line-height: 1.5;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+        }
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid rgba(56, 189, 248, 0.45);
+            background-color: rgba(2, 6, 23, 0.72);
+            color: var(--text-light);
+            font-size: 1rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(6px);
+            transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+        }
+        .carousel-btn:hover {
+            background-color: var(--primary);
+            color: var(--nav-bg);
+            transform: translateY(-50%) scale(1.06);
+        }
+        .carousel-btn--prev { left: 16px; }
+        .carousel-btn--next { right: 16px; }
+        .carousel-indicators {
+            position: absolute;
+            bottom: 14px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            display: flex;
+            gap: 8px;
+        }
+        .carousel-indicators button {
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            border: none;
+            background-color: rgba(248, 250, 252, 0.45);
+            cursor: pointer;
+            padding: 0;
+            transition: width 0.25s ease, background-color 0.25s ease;
+        }
+        .carousel-indicators button.active {
+            width: 28px;
+            background-color: var(--primary);
+        }
+        .noticias-mas-wrap {
+            text-align: center;
+            margin-top: 24px;
+        }
+        .noticias-mas-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: gap 0.25s ease, color 0.25s ease;
+        }
+        .noticias-mas-link:hover {
+            gap: 12px;
+            color: #7dd3fc;
+        }
+        @media (max-width: 768px) {
+            .carousel {
+                aspect-ratio: 4 / 3;
+            }
+            .slide-overlay {
+                padding: 20px 20px 38px;
+            }
+            .slide--graphic .slide-overlay {
+                max-width: 100%;
+                padding: 24px 22px 42px;
+            }
+            .slide-graphic-icon {
+                right: 5%;
+                font-size: 5.5rem;
+            }
+            .carousel-btn {
+                width: 36px;
+                height: 36px;
+                font-size: 0.85rem;
+            }
+            .carousel-btn--prev { left: 10px; }
+            .carousel-btn--next { right: 10px; }
+        }
+
         /* === FOOTER === */
         .site-footer {
             background-color: var(--nav-bg);
@@ -426,38 +615,58 @@
         </div>
     </section>
 
-    <!-- SECCIÓN DE NOTICIAS -->
+    <!-- SECCIÓN DE NOTICIAS (CARRUSEL) -->
     <section id="noticias" class="seccion">
         <div class="contenedor">
             <h2 class="titulo-seccion">📰 Noticias <span>Destacadas</span></h2>
-            <p class="subtitulo-seccion">Entérate de los últimos eventos, torneos y avisos de la liga.</p>
-            
-            <div class="grid-noticias" id="contenedor-noticias">
-                
-                <article class="noticia-card">
-                    <div class="noticia-img">
-                        <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?q=80&w=800&auto=format&fit=crop" alt="Estatal CONADE">
-                        <span class="noticia-fecha">21 Feb, 2026</span>
-                    </div>
-                    <div class="noticia-contenido">
-                        <h3>Estatal de Tiro con Arco – Selectivo CONADE 2026</h3>
-                        <p>Estadio 20 de Noviembre. Asiste y apoya a nuestros atletas en su camino a la etapa nacional.</p>
-                        <a href="#" class="btn-leer">Leer más <span>→</span></a>
-                    </div>
-                </article>
+            <p class="subtitulo-seccion">Entérate de los últimos eventos, sedes y avisos de la liga.</p>
 
-                <article class="noticia-card">
-                    <div class="noticia-img">
-                        <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34f8?q=80&w=800&auto=format&fit=crop" alt="Nueva Piel 2026">
-                        <span class="noticia-fecha">15 Ene, 2026</span>
-                    </div>
-                    <div class="noticia-contenido">
-                        <h3>Nueva Piel 2026</h3>
-                        <p>Presentamos los nuevos uniformes oficiales de la Liga Municipal. Conoce los diseños de esta temporada.</p>
-                        <a href="#" class="btn-leer">Leer más <span>→</span></a>
-                    </div>
-                </article>
+            <div class="carousel-wrap">
+                <div class="carousel" aria-label="Carrusel de noticias">
+                    <div class="carousel-track">
+                        <a class="slide" href="noticias.html">
+                            <img src="images/noticias/coahuila-conade-2027.jpg" alt="Coahuila será sede del Tiro con Arco en CONADE 2027">
+                            <div class="slide-overlay">
+                                <span class="slide-badge">CONADE 2027</span>
+                                <h3>Coahuila será sede del Tiro con Arco</h3>
+                                <p>Olimpiada Nacional 2027 · Del 22 de abril al 4 de junio.</p>
+                            </div>
+                        </a>
 
+                        <a class="slide slide--graphic" href="biblioteca.html">
+                            <i class="fa-solid fa-book-open slide-graphic-icon" aria-hidden="true"></i>
+                            <div class="slide-overlay">
+                                <span class="slide-badge">Biblioteca</span>
+                                <h3>Anexo Técnico CONADE 2027 ya disponible</h3>
+                                <p>Consulta en línea o descarga la normativa vigente y manuales oficiales.</p>
+                            </div>
+                        </a>
+
+                        <a class="slide slide--graphic" href="registro.html">
+                            <i class="fa-solid fa-bullseye slide-graphic-icon" aria-hidden="true"></i>
+                            <div class="slide-overlay">
+                                <span class="slide-badge">Registro</span>
+                                <h3>Afiliación abierta a la Liga Municipal</h3>
+                                <p>Completa tu solicitud de registro en línea y consulta el aviso de privacidad.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <button type="button" class="carousel-btn carousel-btn--prev" onclick="moverSlide(-1)" aria-label="Noticia anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button type="button" class="carousel-btn carousel-btn--next" onclick="moverSlide(1)" aria-label="Siguiente noticia">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                    <div class="carousel-indicators" role="tablist" aria-label="Indicadores de noticias"></div>
+                </div>
+
+                <div class="noticias-mas-wrap">
+                    <a href="noticias.html" class="noticias-mas-link">
+                        Ver todas las noticias <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
