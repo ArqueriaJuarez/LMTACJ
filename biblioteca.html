@@ -39,11 +39,18 @@
         <section class="page-hero">
             <div class="contenedor">
                 <h1>Biblioteca <span>Oficial</span></h1>
-                <p>Consulta y descarga reglamentos vigentes, anexos técnicos, libros y manuales de entrenamiento para atletas, entrenadores y jueces.</p>
+                <p>Consulta en línea o descarga reglamentos vigentes, anexos técnicos, libros y manuales de formación para atletas, entrenadores y jueces.</p>
+
+                <div class="filtros-biblioteca" role="group" aria-label="Filtrar documentos por categoría">
+                    <button type="button" class="filtro-btn activo" data-filtro="todos">Todos</button>
+                    <button type="button" class="filtro-btn" data-filtro="reglamentos">Reglamentos</button>
+                    <button type="button" class="filtro-btn" data-filtro="anexos">Anexos Técnicos</button>
+                    <button type="button" class="filtro-btn" data-filtro="manuales">Libros y Manuales</button>
+                </div>
             </div>
         </section>
 
-        <section class="seccion">
+        <section class="seccion" data-categoria="reglamentos">
             <div class="contenedor">
                 <h2 class="seccion-titulo">
                     <i class="fa-solid fa-scale-balanced"></i>
@@ -58,22 +65,65 @@
                         <h3>Reglamento World Archery</h3>
                         <p>Reglamentos oficiales de World Archery divididos por libros.</p>
                         <div class="doc-links">
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1I-qAkaSB4pgcfF15g4CSJFIKhRzVNujd" target="_blank" rel="noopener noreferrer">
-                                <span>Libro 1 – Constitución y Procedimientos</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1-JQ9enrVop8OBrizDfUABiQbWFwtInvs" target="_blank" rel="noopener noreferrer">
-                                <span>Libro 2 – Eventos</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1mrhETWAuzWdQXoL8oyIZkLW-8vj51Ari" target="_blank" rel="noopener noreferrer">
-                                <span>Libro 3 – Aire libre y sala</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1XdayCmX-ZwOuZtOBHY5aAulAK06eCDCq" target="_blank" rel="noopener noreferrer">
-                                <span>Libro 4 – Tiro de campo y 3D</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Libro 1 – Constitución y Procedimientos
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1I-qAkaSB4pgcfF15g4CSJFIKhRzVNujd/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Libro 1">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1I-qAkaSB4pgcfF15g4CSJFIKhRzVNujd" target="_blank" rel="noopener noreferrer" aria-label="Descargar Libro 1">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Libro 2 – Eventos
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1-JQ9enrVop8OBrizDfUABiQbWFwtInvs/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Libro 2">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1-JQ9enrVop8OBrizDfUABiQbWFwtInvs" target="_blank" rel="noopener noreferrer" aria-label="Descargar Libro 2">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Libro 3 – Aire libre y sala
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1mrhETWAuzWdQXoL8oyIZkLW-8vj51Ari/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Libro 3">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1mrhETWAuzWdQXoL8oyIZkLW-8vj51Ari" target="_blank" rel="noopener noreferrer" aria-label="Descargar Libro 3">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Libro 4 – Tiro de campo y 3D
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1XdayCmX-ZwOuZtOBHY5aAulAK06eCDCq/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Libro 4">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1XdayCmX-ZwOuZtOBHY5aAulAK06eCDCq" target="_blank" rel="noopener noreferrer" aria-label="Descargar Libro 4">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </article>
 
@@ -82,44 +132,66 @@
                             <span class="doc-badge">Municipal</span>
                         </div>
                         <h3>Reglamento LMTACJ</h3>
-                        <p>Normativa y lineamientos vigentes para las actividades y competencias de la Liga Municipal.</p>
+                        <p>Normativa y lineamientos vigentes para las actividades y competencias de la Liga Municipal de Tiro con Arco de Ciudad Juárez.</p>
                         <div class="doc-links">
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=125yb46DAdZXEcJ5qs3QKFvGJvNpi_oJM" target="_blank" rel="noopener noreferrer">
-                                <span>Reglamento LMTACJ</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Reglamento LMTACJ
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/125yb46DAdZXEcJ5qs3QKFvGJvNpi_oJM/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Reglamento LMTACJ">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=125yb46DAdZXEcJ5qs3QKFvGJvNpi_oJM" target="_blank" rel="noopener noreferrer" aria-label="Descargar Reglamento LMTACJ">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section class="seccion">
+        <section class="seccion" data-categoria="anexos">
             <div class="contenedor">
                 <h2 class="seccion-titulo">
                     <i class="fa-solid fa-clipboard-list"></i>
                     Anexos Técnicos
                 </h2>
 
-                <div class="biblioteca-grid">
-                    <article class="doc-card">
-                        <div class="doc-card-header">
-                            <span class="doc-badge">2027</span>
+                <div class="biblioteca-grid biblioteca-grid--single">
+                    <article class="doc-card doc-card--featured">
+                        <div class="doc-card-body">
+                            <div class="doc-card-header">
+                                <span class="doc-badge">Vigente 2027</span>
+                            </div>
+                            <h3>Anexo Técnico CONADE 2027</h3>
+                            <p>Especificaciones técnicas oficiales, categorías, distancias y lineamientos de competencia para la temporada 2027.</p>
                         </div>
-                        <h3>Anexo Técnico CONADE 2027</h3>
-                        <p>Especificaciones técnicas oficiales para la temporada 2027.</p>
                         <div class="doc-links">
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1vY3b86vSb3SAnF35dHdj2k2li5i9490T" target="_blank" rel="noopener noreferrer">
-                                <span>Anexo Técnico CONADE 2027</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Anexo Técnico CONADE 2027
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1vY3b86vSb3SAnF35dHdj2k2li5i9490T/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Anexo Técnico CONADE 2027">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1vY3b86vSb3SAnF35dHdj2k2li5i9490T" target="_blank" rel="noopener noreferrer" aria-label="Descargar Anexo Técnico CONADE 2027">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <section class="seccion">
+        <section class="seccion" data-categoria="manuales">
             <div class="contenedor">
                 <h2 class="seccion-titulo">
                     <i class="fa-solid fa-book-open"></i>
@@ -129,37 +201,91 @@
                 <div class="biblioteca-grid">
                     <article class="doc-card">
                         <div class="doc-card-header">
-                            <span class="doc-badge">Formación</span>
+                            <span class="doc-badge">Iniciación</span>
                         </div>
-                        <h3>Material de apoyo</h3>
-                        <p>Libros y manuales de consulta para iniciación, práctica y entrenamiento.</p>
+                        <h3>Primeros pasos</h3>
+                        <p>Guías prácticas para arqueros que comienzan en la disciplina.</p>
                         <div class="doc-links">
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1UnJ4CiRJrv8VGx978pQcoRMlKsvOBCly" target="_blank" rel="noopener noreferrer">
-                                <span>Manual de iniciación</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1fj8xDfZWbpfs4dNC3fA0tVm-fBlJe5zd" target="_blank" rel="noopener noreferrer">
-                                <span>Tiro con Arco SEP</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1zXVYZufezPsMtYJWTtQL1AQ-F8fhOmax" target="_blank" rel="noopener noreferrer">
-                                <span>Manual de tiro del debutante FITA</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
-                            <a class="btn-doc" href="https://drive.google.com/uc?export=download&id=1GFeqXQ-lD5j3EjcvuyYLN_jhConXrxfd" target="_blank" rel="noopener noreferrer">
-                                <span>Manual para entrenadores</span>
-                                <i class="fa-solid fa-download"></i>
-                            </a>
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Manual de iniciación
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1UnJ4CiRJrv8VGx978pQcoRMlKsvOBCly/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Manual de iniciación">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1UnJ4CiRJrv8VGx978pQcoRMlKsvOBCly" target="_blank" rel="noopener noreferrer" aria-label="Descargar Manual de iniciación">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Manual de tiro del debutante FITA
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1zXVYZufezPsMtYJWTtQL1AQ-F8fhOmax/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Manual de tiro del debutante FITA">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1zXVYZufezPsMtYJWTtQL1AQ-F8fhOmax" target="_blank" rel="noopener noreferrer" aria-label="Descargar Manual de tiro del debutante FITA">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="doc-card">
+                        <div class="doc-card-header">
+                            <span class="doc-badge">Entrenamiento</span>
+                        </div>
+                        <h3>Formación y enseñanza</h3>
+                        <p>Material de consulta para programas escolares, instructores y entrenadores.</p>
+                        <div class="doc-links">
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Tiro con Arco SEP
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1fj8xDfZWbpfs4dNC3fA0tVm-fBlJe5zd/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Tiro con Arco SEP">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1fj8xDfZWbpfs4dNC3fA0tVm-fBlJe5zd" target="_blank" rel="noopener noreferrer" aria-label="Descargar Tiro con Arco SEP">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="doc-item">
+                                <span class="doc-item-title">
+                                    <i class="fa-regular fa-file-pdf"></i>
+                                    Manual para entrenadores
+                                </span>
+                                <div class="doc-item-actions">
+                                    <a class="btn-doc-action btn-doc-action--ver" href="https://drive.google.com/file/d/1GFeqXQ-lD5j3EjcvuyYLN_jhConXrxfd/view" target="_blank" rel="noopener noreferrer" aria-label="Ver Manual para entrenadores">
+                                        <i class="fa-regular fa-eye"></i> Ver
+                                    </a>
+                                    <a class="btn-doc-action btn-doc-action--descargar" href="https://drive.google.com/uc?export=download&id=1GFeqXQ-lD5j3EjcvuyYLN_jhConXrxfd" target="_blank" rel="noopener noreferrer" aria-label="Descargar Manual para entrenadores">
+                                        <i class="fa-solid fa-download"></i> Bajar
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </article>
                 </div>
-
-                <div class="biblioteca-nota">
-                    <i class="fa-solid fa-circle-info"></i>
-                    <p>Los documentos se descargan desde Google Drive en una pestaña nueva. Si algún enlace falla o necesitas un documento adicional, escríbenos a <a href="mailto:arqueriajuarez@gmail.com">arqueriajuarez@gmail.com</a>.</p>
-                </div>
             </div>
         </section>
+
+        <div class="contenedor">
+            <div class="biblioteca-nota">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>Usa <strong>Ver</strong> para consultar el documento en Google Drive o <strong>Bajar</strong> para descargarlo directamente. Si algún enlace falla o necesitas un documento adicional, escríbenos a <a href="mailto:arqueriajuarez@gmail.com">arqueriajuarez@gmail.com</a>.</p>
+            </div>
+        </div>
     </main>
 
     <footer class="site-footer">
@@ -184,6 +310,21 @@
                 menuBtn.setAttribute('aria-expanded', abierto);
             });
         }
+
+        const filtros = document.querySelectorAll('.filtro-btn');
+        const secciones = document.querySelectorAll('[data-categoria]');
+
+        filtros.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const objetivo = btn.dataset.filtro;
+                filtros.forEach((b) => b.classList.remove('activo'));
+                btn.classList.add('activo');
+
+                secciones.forEach((sec) => {
+                    sec.hidden = objetivo !== 'todos' && sec.dataset.categoria !== objetivo;
+                });
+            });
+        });
     </script>
 </body>
 </html>
