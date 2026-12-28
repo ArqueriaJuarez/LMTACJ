@@ -1,110 +1,144 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Misión y Visión | Liga Municipal de Tiro con Arco de Ciudad Juárez</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión y Visión | LMTACJ</title>
+    <meta name="description" content="Misión y visión de la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
 
-<meta name="description" content="Misión y visión de la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link rel="icon" href="Logo Circulo.ico">
-
-<style>
-body{
-  margin:0;
-  font-family:Arial;
-  background:#0f172a;
-  color:white;
-}
-
-header{
-  background:#020617;
-  padding:20px;
-  text-align:center;
-}
-
-section{
-  max-width:900px;
-  margin:40px auto;
-  padding:30px;
-  background:#020617;
-  border-radius:15px;
-  box-shadow:0 0 15px rgba(0,0,0,.5);
-}
-
-h1, h2{
-  color:#38bdf8;
-  text-align:center;
-}
-
-p{
-  font-size:1.1rem;
-  line-height:1.6;
-  margin-top:15px;
-}
-
-.btn-regresar{
-  display:inline-block;
-  margin-top:30px;
-  background:#38bdf8;
-  color:#020617;
-  padding:12px 30px;
-  border-radius:10px;
-  font-weight:bold;
-  text-decoration:none;
-  transition:.3s;
-}
-
-.btn-regresar:hover{
-  background:#0ea5e9;
-}
-  .img-principal{
-  width:100%;
-  max-width:400px;
-  margin:0 auto 40px;
-  display:block;
-  border-radius:15px;
-}
-</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
-
 <body>
 
-<header>
-  <h1>🎯 Liga Municipal de Tiro con Arco de Ciudad Juárez</h1>
-</header>
-<img 
-  src="images/mision-vision.png" 
-  alt="Misión y Visión Liga Municipal de Tiro con Arco" 
-  class="img-principal"
->
-<section>
-  <h2>Misión</h2>
-  <p>
-    La Liga Municipal de Tiro con Arco de Ciudad Juárez tiene como misión 
-    organizar, promover y fortalecer la práctica del tiro con arco en el municipio, 
-    integrando a la mayoría de los clubes afiliados bajo un marco común de trabajo, 
-    competencia y desarrollo deportivo. 
-    Actuamos como vínculo institucional entre los clubes y 
-    la Dirección de Deportes del Municipio de Ciudad Juárez, impulsando procesos transparentes, 
-    equitativos y formativos que permitan el crecimiento integral de atletas,
-    entrenadores y jueces, desde la iniciación hasta el alto rendimiento.
-  </p>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Logo%20Circulo.png" alt="Logo LMTACJ">
+                <span>Arquería <b>Juárez</b></span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="noticias.html">Noticias</a>
+                <a href="atletas.html">Atletas</a>
+                <a href="index.html#clubes">Clubes</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="mision-vision.html" class="activo">Nosotros</a>
+            </div>
+        </nav>
+    </header>
 
-  <h2>Visión</h2>
-  <p>
-    Ser una liga municipal sólida, incluyente y referente a nivel estatal y nacional,
-    reconocida por su organización, su impacto formativo y su capacidad de coordinación entre clubes,
-    autoridades deportivas y la comunidad.
-Aspiramos a consolidar a Ciudad Juárez como un semillero de talento en el tiro con arco, 
-    generando oportunidades de desarrollo deportivo, representación competitiva y 
-    formación de valores a través del deporte.
-  </p>
+    <main>
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Misión y <span>Visión</span></h1>
+                <p>Conoce el propósito institucional de la Liga Municipal de Tiro con Arco de Ciudad Juárez y el rumbo que guía nuestro trabajo con clubes, atletas, entrenadores y jueces.</p>
+            </div>
+        </section>
 
-  <div style="text-align:center;">
-    <a href="index.html" class="btn-regresar">⬅ Regresar al inicio</a>
-  </div>
-</section>
+        <section class="seccion">
+            <div class="contenedor">
+                <div class="mv-grid">
+                    <article class="mv-card">
+                        <span class="mv-icon" aria-hidden="true">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </span>
+                        <h2>Misión</h2>
+                        <p>
+                            La Liga Municipal de Tiro con Arco de Ciudad Juárez tiene como misión organizar, promover y fortalecer la práctica del tiro con arco en el municipio, integrando a la mayoría de los clubes afiliados bajo un marco común de trabajo, competencia y desarrollo deportivo.
+                        </p>
+                        <p>
+                            Actuamos como vínculo institucional entre los clubes y la Dirección de Deportes del Municipio de Ciudad Juárez, impulsando procesos transparentes, equitativos y formativos que permitan el crecimiento integral de atletas, entrenadores y jueces, desde la iniciación hasta el alto rendimiento.
+                        </p>
+                    </article>
 
+                    <article class="mv-card">
+                        <span class="mv-icon" aria-hidden="true">
+                            <i class="fa-solid fa-compass"></i>
+                        </span>
+                        <h2>Visión</h2>
+                        <p>
+                            Ser una liga municipal sólida, incluyente y referente a nivel estatal y nacional, reconocida por su organización, su impacto formativo y su capacidad de coordinación entre clubes, autoridades deportivas y la comunidad.
+                        </p>
+                        <p>
+                            Aspiramos a consolidar a Ciudad Juárez como un semillero de talento en el tiro con arco, generando oportunidades de desarrollo deportivo, representación competitiva y formación de valores a través del deporte.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <h2 class="seccion-titulo">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Pilares de la Liga
+                </h2>
+
+                <div class="pilares-grid">
+                    <div class="pilar-item">
+                        <i class="fa-solid fa-handshake"></i>
+                        <h3>Coordinación</h3>
+                        <p>Vínculo institucional entre clubes, autoridades deportivas y comunidad.</p>
+                    </div>
+                    <div class="pilar-item">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        <h3>Transparencia</h3>
+                        <p>Procesos claros y equitativos en la organización y competencia.</p>
+                    </div>
+                    <div class="pilar-item">
+                        <i class="fa-solid fa-users"></i>
+                        <h3>Inclusión</h3>
+                        <p>Una liga sólida que integra y abre oportunidades en todo el municipio.</p>
+                    </div>
+                    <div class="pilar-item">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>Desarrollo</h3>
+                        <p>Crecimiento integral desde la iniciación hasta el alto rendimiento.</p>
+                    </div>
+                </div>
+
+                <div class="cta-centrado">
+                    <a href="index.html" class="btn-secondary">
+                        <i class="fa-solid fa-arrow-left"></i> Volver al inicio
+                    </a>
+                    <a href="biblioteca.html" class="btn-primary">
+                        <i class="fa-solid fa-book-open"></i> Ir a la Biblioteca
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="registro.html">Registro</a>
+                <a href="terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        if (menuBtn && navLinks) {
+            menuBtn.addEventListener('click', () => {
+                const abierto = navLinks.classList.toggle('activo');
+                menuBtn.setAttribute('aria-expanded', abierto);
+            });
+        }
+    </script>
 </body>
 </html>
