@@ -504,44 +504,73 @@ main {
 
 .volver-inicio-wrap {
     display: flex;
+    align-items: center;
     justify-content: center;
-    margin-top: 40px;
+    gap: 20px;
+    margin-top: 48px;
+}
+
+.volver-inicio-wrap::before,
+.volver-inicio-wrap::after {
+    content: "";
+    flex: 1;
+    max-width: 180px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.35), transparent);
 }
 
 .btn-volver-inicio {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    padding: 12px 26px;
+    gap: 12px;
+    padding: 8px 24px 8px 8px;
     border-radius: 999px;
-    background-color: rgba(56, 189, 248, 0.08);
-    border: 1px solid rgba(56, 189, 248, 0.35);
-    color: var(--primary);
-    font-size: 0.9rem;
+    background: linear-gradient(135deg, #0b162c 0%, #020617 100%);
+    border: 1px solid rgba(56, 189, 248, 0.42);
+    color: var(--text-light);
+    font-size: 0.88rem;
     font-weight: 700;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
     text-decoration: none;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    white-space: nowrap;
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
 
-.btn-volver-inicio i {
-    transition: transform 0.25s ease;
+.btn-volver-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
 }
 
 .btn-volver-inicio:hover,
 .btn-volver-inicio:focus-visible {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, #0f2544 0%, #041024 100%);
+    transform: translateY(-2px);
+    box-shadow:
+        0 10px 26px rgba(56, 189, 248, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.btn-volver-inicio:hover .btn-volver-icon,
+.btn-volver-inicio:focus-visible .btn-volver-icon {
     background-color: var(--primary);
     border-color: var(--primary);
     color: var(--nav-bg);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.32);
-}
-
-.btn-volver-inicio:hover i,
-.btn-volver-inicio:focus-visible i {
-    transform: translateX(-4px);
+    transform: translateX(-2px);
 }
 
 .doc-card {
