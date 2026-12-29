@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario | LMTACJ</title>
+    <meta name="description" content="Calendario de torneos y eventos de la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=12">
+    <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Logo%20Circulo.png" alt="Logo LMTACJ">
+                <span>Arquería <b>Juárez</b></span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="noticias.html">Noticias</a>
+                <a href="calendario.html" class="activo">Calendario</a>
+                <a href="atletas.html">Atletas</a>
+                <a href="index.html#clubes">Clubes</a>
+                <a href="biblioteca.html">Biblioteca</a>
+                <a href="mision-vision.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="contenedor">
+                <h1>Calendario de <span>Eventos</span></h1>
+                <p>Torneos y actividades de la liga. Las fechas se actualizan automáticamente.</p>
+            </div>
+        </section>
+
+        <section class="seccion seccion--compacta">
+            <div class="contenedor" style="text-align:center">
+                <iframe title="Calendario de eventos de la LMTACJ"
+                    src="https://calendar.google.com/calendar/embed?src=arqueriajuarez%40gmail.com&ctz=America%2FCiudad_Juarez&hl=es&mode=AGENDA&showTitle=0&showPrint=0&showCalendars=0&showTz=0"
+                    style="width:100%;height:600px;border:0;border-radius:12px;background:#fff"></iframe>
+                <p style="margin-top:25px">
+                    <a href="https://calendar.google.com/calendar/render?cid=arqueriajuarez%40gmail.com" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-block;padding:12px 24px;border-radius:50px;background:#38bdf8;color:#020617;font-weight:700;text-decoration:none">
+                        <i class="fa-brands fa-google" aria-hidden="true"></i> Agregar a mi Google Calendar
+                    </a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2026 Liga Municipal de Tiro con Arco de Ciudad Juárez</p>
+            <div class="footer-links">
+                <a href="index.html">Inicio</a>
+                <a href="mision-vision.html">Misión y Visión</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="terminos-y-condiciones.html">Aviso de Privacidad</a>
+            </div>
+            <div class="footer-social" aria-label="Redes sociales">
+                <a href="https://www.facebook.com/arqueriadejuarez" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/arqueriajuarez/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://x.com/ArqueriaJuarez" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="mailto:arqueriajuarez@gmail.com" aria-label="Correo electrónico">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        if (menuBtn && navLinks) {
+            menuBtn.addEventListener('click', () => {
+                const abierto = navLinks.classList.toggle('activo');
+                menuBtn.setAttribute('aria-expanded', abierto);
+            });
+        }
+
+        const filtros = document.querySelectorAll('.filtro-btn');
+        const secciones = document.querySelectorAll('[data-categoria]');
+
+        filtros.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const objetivo = btn.dataset.filtro;
+                filtros.forEach((b) => b.classList.remove('activo'));
+                btn.classList.add('activo');
+
+                secciones.forEach((sec) => {
+                    sec.hidden = objetivo !== 'todos' && sec.dataset.categoria !== objetivo;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
