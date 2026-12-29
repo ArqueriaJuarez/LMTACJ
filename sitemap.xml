@@ -7,11 +7,6 @@
   </url>
 
   <url>
-    <loc>https://arqueriajuarez.github.io/LMTACJ/index.html</loc>
-    <priority>0.90</priority>
-  </url>
-
-  <url>
     <loc>https://arqueriajuarez.github.io/LMTACJ/noticias.html</loc>
     <priority>0.85</priority>
   </url>
