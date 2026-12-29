@@ -1972,3 +1972,13 @@ main {
         justify-content: center;
     }
 }
+
+/* === DATOS DE CLUBES === */
+.club-sede { margin-top: 20px; padding: 20px; border: 1px solid rgba(56,189,248,.25); border-radius: 12px; line-height: 1.7; overflow-wrap: anywhere; }
+.club-sede h3 { margin-bottom: 8px; color: #38bdf8; }
+.club-sede a { color: #38bdf8; }
+.club-botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 15px; }
+.club-sede a.club-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 50px; font-weight: 700; text-decoration: none; transition: transform .3s; }
+.club-sede a.club-btn:hover { transform: translateY(-3px); }
+.club-sede a.club-btn--fb { background: #1877f2; color: #fff; }
+.club-sede a.club-btn--gm { background: #fff; color: #020617; }
