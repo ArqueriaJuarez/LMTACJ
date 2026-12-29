@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=14">
+    <link rel="stylesheet" href="styles.css?v=16">
     <link rel="icon" type="image/x-icon" href="Logo%20Circulo.ico">
 </head>
 <body>
@@ -47,10 +47,17 @@
 
         <section class="seccion seccion--compacta">
             <div class="contenedor">
+                <div class="filtros-atletas">
+                    <label class="filtro-btn">Atletas por club
+                        <select id="filtro-club"><option value="">Todos los clubes</option></select>
+                    </label>
+                    <button type="button" class="filtro-btn" id="orden-az" aria-pressed="false">Atletas por orden alfabético (A–Z)</button>
+                </div>
+
                 <div class="fut-grid">
 
                     <!-- TARJETA ATLETA: JOSÉ FELIPE CERECEDO -->
-                    <a href="fichas/atleta-jose-felipe-cerecedo.html" class="fut-card-link" aria-label="Ver ficha de José Felipe Cerecedo">
+                    <a href="fichas/atleta-jose-felipe-cerecedo.html" class="fut-card-link" data-apellido="Cerecedo" aria-label="Ver ficha de José Felipe Cerecedo">
                         <article class="fut-card">
                             <svg class="fut-card-bg" viewBox="0 0 320 440" preserveAspectRatio="none" aria-hidden="true">
                                 <defs>
@@ -120,7 +127,7 @@
                     </a>
 
                     <!-- TARJETA ATLETA: NANCY VICENCIO -->
-                    <a href="fichas/atleta-nancy-vicencio.html" class="fut-card-link" aria-label="Ver ficha de Nancy Vicencio">
+                    <a href="fichas/atleta-nancy-vicencio.html" class="fut-card-link" data-apellido="Vicencio" aria-label="Ver ficha de Nancy Vicencio">
                         <article class="fut-card">
                             <svg class="fut-card-bg" viewBox="0 0 320 440" preserveAspectRatio="none" aria-hidden="true">
                                 <defs>
@@ -266,6 +273,33 @@
                 menuBtn.setAttribute('aria-expanded', abierto);
             });
         }
+    </script>
+    <script>
+        (() => {
+            const grid = document.querySelector('.fut-grid');
+            const tarjetas = [...grid.querySelectorAll('[data-apellido]')];
+            const proxima = grid.querySelector('.fut-card--prox').closest('a');
+            const select = document.getElementById('filtro-club');
+            const boton = document.getElementById('orden-az');
+            const club = (t) => t.querySelector('.fut-club-name').textContent.trim();
+
+            // El menú se llena solo con los clubes que tienen atletas
+            [...new Set(tarjetas.map(club))].sort((a, b) => a.localeCompare(b, 'es'))
+                .forEach((nombre) => select.add(new Option(nombre, nombre)));
+
+            select.addEventListener('change', () => {
+                tarjetas.forEach((t) => { t.style.display = !select.value || club(t) === select.value ? '' : 'none'; });
+            });
+
+            boton.addEventListener('click', () => {
+                const activo = boton.getAttribute('aria-pressed') !== 'true';
+                boton.setAttribute('aria-pressed', activo);
+                const lista = activo
+                    ? [...tarjetas].sort((a, b) => a.dataset.apellido.localeCompare(b.dataset.apellido, 'es'))
+                    : tarjetas;
+                lista.forEach((t) => grid.insertBefore(t, proxima));
+            });
+        })();
     </script>
 </body>
 </html>
