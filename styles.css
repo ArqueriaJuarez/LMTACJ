@@ -1781,28 +1781,23 @@ main {
 
 .club-logo-stage {
     width: 100%;
-    max-width: 300px;
+    max-width: 320px;
     height: 180px;
-    border-radius: 16px;
-    padding: 20px;
+    padding: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid rgba(56, 189, 248, 0.25);
-}
-
-.club-logo-stage--dark {
-    background: radial-gradient(circle at center, #0f294a 0%, #061326 100%);
-}
-
-.club-logo-stage--light {
-    background-color: rgba(248, 250, 252, 0.96);
+    background: transparent;
 }
 
 .club-logo-stage img {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
+}
+
+.club-logo-stage--halo img {
+    filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.92)) drop-shadow(0 0 2px rgba(255, 255, 255, 0.7)) drop-shadow(0 0 12px rgba(56, 189, 248, 0.35));
 }
 
 .club-perfil-card h2 {
