@@ -1,0 +1,72 @@
+[
+  {
+    "summary": "Abierto Dafne Quintero (Monclova) · FASE 1 Definición de selecciones · WAM Trials 1",
+    "location": "Monclova, Coahuila, México",
+    "start": {
+      "date": "2027-01-27"
+    },
+    "end": {
+      "date": "2027-02-01"
+    }
+  },
+  {
+    "summary": "IWS Mérida (MEX) · FASE 2 Proceso selectivo · WAM Trials 2",
+    "location": "Mérida, México",
+    "start": {
+      "date": "2027-02-11"
+    },
+    "end": {
+      "date": "2027-02-15"
+    }
+  },
+  {
+    "summary": "FASE 3 Definición de selecciones · WAM Trials 3",
+    "location": "CNAR",
+    "start": {
+      "date": "2027-02-23"
+    },
+    "end": {
+      "date": "2027-02-28"
+    }
+  },
+  {
+    "summary": "Copa Presidente (sede por definir)",
+    "location": "",
+    "start": {
+      "date": "2027-03-17"
+    },
+    "end": {
+      "date": "2027-03-22"
+    }
+  },
+  {
+    "summary": "Orgullo Nacional CONADE MVA",
+    "location": "Monclova, Coahuila",
+    "start": {
+      "date": "2027-05-13"
+    },
+    "end": {
+      "date": "2027-05-20"
+    }
+  },
+  {
+    "summary": "Selectivo de Titularidad U18-U21 – Mundial Antalya, Turquía",
+    "location": "",
+    "start": {
+      "date": "2027-07-14"
+    },
+    "end": {
+      "date": "2027-07-19"
+    }
+  },
+  {
+    "summary": "WAM CHAMPIONSHIPS 2027 (sede por confirmar)",
+    "location": "",
+    "start": {
+      "date": "2027-10-20"
+    },
+    "end": {
+      "date": "2027-10-25"
+    }
+  }
+]

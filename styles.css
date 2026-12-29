@@ -1985,3 +1985,14 @@ main {
 
 /* Menú en pantallas medianas */
 @media (min-width: 769px) and (max-width: 1050px) { .navbar { padding-left: 12px; padding-right: 12px; } .logo span { display: none; } .nav-links { gap: 12px; } .nav-links a { font-size: 0.72rem; letter-spacing: 0; margin: 0; } }
+/* === AGENDA DE EVENTOS === */
+.agenda { max-width: 760px; margin: 0 auto; text-align: left; }
+.agenda-aviso { text-align: center; color: #94a3b8; }
+.agenda-mes { margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(56,189,248,.3); color: #38bdf8; font-size: 1rem; letter-spacing: 2px; }
+.agenda-evento { display: flex; align-items: center; gap: 20px; margin-bottom: 12px; padding: 16px 20px; border: 1px solid rgba(56,189,248,.18); border-radius: 12px; background: #020617; }
+.agenda-fecha { flex: 0 0 82px; padding-right: 16px; border-right: 2px solid #38bdf8; text-align: center; }
+.agenda-fecha strong { display: block; font-size: 1.35rem; white-space: nowrap; }
+.agenda-fecha span { color: #94a3b8; font-size: .75rem; font-weight: 700; }
+.agenda-info h3 { font-size: 1rem; line-height: 1.4; }
+.agenda-info p { margin-top: 4px; color: #94a3b8; font-size: .85rem; }
+@media (max-width: 500px) { .agenda-evento { gap: 14px; padding: 14px; } .agenda-fecha { flex-basis: 66px; padding-right: 10px; } .agenda-fecha strong { font-size: 1.1rem; } }
