@@ -1,20 +1,6 @@
 let indiceSlide = 0;
 let autoSlideTimer = null;
-
-function abrirModal(src) {
-  const modal = document.getElementById("modalImagen");
-  const img = document.getElementById("imagenModal");
-  const btn = document.getElementById("btnDescargar");
-  if (!modal || !img || !btn) return;
-  modal.style.display = "flex";
-  img.src = src;
-  btn.href = src;
-}
-
-function cerrarModal() {
-  const modal = document.getElementById("modalImagen");
-  if (modal) modal.style.display = "none";
-}
+let ratonEncima = false;
 
 function moverSlide(direccion) {
   const slides = document.querySelectorAll(".carousel .slide");
@@ -36,9 +22,14 @@ function actualizarCarrusel() {
 
   dots.forEach((dot, idx) => {
     dot.classList.toggle("active", idx === indiceSlide);
-    if (dot.tagName === "BUTTON") {
-      dot.setAttribute("aria-selected", idx === indiceSlide ? "true" : "false");
-    }
+    if (idx === indiceSlide) dot.setAttribute("aria-current", "true");
+    else dot.removeAttribute("aria-current");
+  });
+
+  // Solo la noticia visible se puede alcanzar con el teclado
+  document.querySelectorAll(".carousel .slide").forEach((slide, idx) => {
+    slide.tabIndex = idx === indiceSlide ? 0 : -1;
+    slide.setAttribute("aria-hidden", idx === indiceSlide ? "false" : "true");
   });
 }
 
@@ -47,6 +38,8 @@ function iniciarAutoSlide() {
   if (slides.length <= 1) return;
 
   detenerAutoSlide();
+  // No avanzar mientras el ratón está encima o se navega con el teclado
+  if (ratonEncima || document.querySelector(".carousel :focus-visible, .carousel:focus-visible")) return;
   autoSlideTimer = setInterval(() => {
     moverSlide(1);
   }, 6000);
@@ -67,14 +60,6 @@ document.addEventListener("DOMContentLoaded", () => {
     menuBtn.addEventListener("click", () => {
       const abierto = navLinks.classList.toggle("activo");
       menuBtn.setAttribute("aria-expanded", abierto ? "true" : "false");
-    });
-  }
-
-  // Modal galería (si existe en la página)
-  const modal = document.querySelector(".modal");
-  if (modal) {
-    modal.addEventListener("click", (e) => {
-      if (e.target.classList.contains("modal")) cerrarModal();
     });
   }
 
@@ -106,8 +91,40 @@ document.addEventListener("DOMContentLoaded", () => {
   iniciarAutoSlide();
 
   // Pausar al pasar el cursor
-  carousel.addEventListener("mouseenter", detenerAutoSlide);
-  carousel.addEventListener("mouseleave", iniciarAutoSlide);
+  carousel.addEventListener("pointerenter", (e) => {
+    if (e.pointerType !== "mouse") return;
+    ratonEncima = true;
+    detenerAutoSlide();
+  });
+  carousel.addEventListener("pointerleave", (e) => {
+    if (e.pointerType !== "mouse") return;
+    ratonEncima = false;
+    iniciarAutoSlide();
+  });
+
+  // Pausar al navegar con teclado y reanudar al salir del carrusel
+  carousel.addEventListener("focusin", (e) => {
+    if (e.target.matches(":focus-visible")) detenerAutoSlide();
+  });
+  carousel.addEventListener("focusout", (e) => {
+    if (!carousel.contains(e.relatedTarget)) setTimeout(iniciarAutoSlide, 0);
+  });
+
+  // Flechas del teclado cuando el carrusel está seleccionado
+  carousel.tabIndex = 0;
+  carousel.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    const enNoticia = e.target.classList.contains("slide");
+    moverSlide(e.key === "ArrowRight" ? 1 : -1);
+    if (enNoticia) slides[indiceSlide].focus({ preventScroll: true });
+    detenerAutoSlide();
+  });
+
+  // Reiniciar el tiempo después de usar las flechas en pantalla
+  carousel.querySelectorAll(".carousel-btn").forEach((boton) => {
+    boton.addEventListener("click", iniciarAutoSlide);
+  });
 
   // Soporte swipe táctil en celular
   let startX = 0;
