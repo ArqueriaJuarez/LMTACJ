@@ -1781,13 +1781,15 @@ main {
 
 .club-logo-stage {
     width: 100%;
-    max-width: 320px;
+    max-width: 300px;
     height: 180px;
-    padding: 12px;
+    border-radius: 16px;
+    padding: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: transparent;
+    background: radial-gradient(circle at center, #0f294a 0%, #061326 100%);
+    border: 1px solid rgba(56, 189, 248, 0.25);
 }
 
 .club-logo-stage img {
