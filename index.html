@@ -4,6 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LMTACJ | Liga Municipal de Tiro con Arco</title>
+    <meta name="description" content="Sitio oficial de la Liga Municipal de Tiro con Arco de Ciudad Juárez. Noticias, clubes afiliados, atletas, biblioteca de reglamentos, registro y contacto.">
+
+    <!-- Vista previa en redes (WhatsApp, Facebook, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="LMTACJ | Arquería Juárez">
+    <meta property="og:title" content="LMTACJ | Liga Municipal de Tiro con Arco de Ciudad Juárez">
+    <meta property="og:description" content="Noticias, clubes afiliados, atletas, biblioteca de reglamentos y registro oficial de la Liga Municipal de Tiro con Arco de Ciudad Juárez.">
+    <meta property="og:url" content="https://arqueriajuarez.github.io/LMTACJ/">
+    <meta property="og:image" content="https://arqueriajuarez.github.io/LMTACJ/Logo%20Circulo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="LMTACJ | Liga Municipal de Tiro con Arco">
+    <meta name="twitter:description" content="Noticias, clubes afiliados, atletas, biblioteca de reglamentos y registro oficial en Ciudad Juárez.">
+    <meta name="twitter:image" content="https://arqueriajuarez.github.io/LMTACJ/Logo%20Circulo.png">
     
     <!-- Fuentes de Google -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,98 +139,6 @@
             color: var(--text-muted);
             margin-bottom: 50px;
             font-size: 1.1rem;
-        }
-
-        /* === GRID DE NOTICIAS === */
-        .grid-noticias {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .noticia-card {
-            background-color: var(--nav-bg);
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid rgba(56, 189, 248, 0.1);
-        }
-
-        .noticia-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
-            border-color: rgba(56, 189, 248, 0.4);
-        }
-
-        .noticia-img {
-            position: relative;
-            height: 200px;
-        }
-
-        .noticia-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-
-        .noticia-card:hover .noticia-img img {
-            transform: scale(1.05);
-        }
-
-        .noticia-fecha {
-            position: absolute;
-            bottom: 15px;
-            right: 15px;
-            background-color: var(--primary);
-            color: var(--nav-bg);
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-weight: 700;
-            font-size: 0.85rem;
-            z-index: 2;
-        }
-
-        .noticia-contenido {
-            padding: 25px;
-        }
-
-        .noticia-contenido h3 {
-            font-size: 1.3rem;
-            color: var(--primary);
-            margin-bottom: 15px;
-            line-height: 1.4;
-        }
-
-        .noticia-contenido p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            line-height: 1.6;
-            margin-bottom: 20px;
-        }
-
-        .btn-leer {
-            color: var(--text-light);
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.9rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            transition: color 0.3s ease;
-        }
-
-        .btn-leer:hover {
-            color: var(--primary);
-        }
-
-        .btn-leer span {
-            transition: transform 0.3s ease;
-        }
-
-        .btn-leer:hover span {
-            transform: translateX(5px);
         }
 
         /* === SECCIÓN HERO (PORTADA) === */
@@ -712,13 +634,14 @@
             <img src="Logo Circulo.png" alt="Logo Liga Municipal de Tiro con Arco" class="hero-logo">
             <h1>Pasión por la <span>Arquería</span> en Ciudad Juárez</h1>
             <p>Apoyamos en la formación de atletas con disciplina, respeto y excelencia deportiva. Únete a la Liga Municipal de Tiro con Arco y eleva tu nivel al máximo.</p>
+            <a href="registro.html" class="btn-primary">Afíliate a la Liga</a>
         </div>
     </section>
 
     <!-- SECCIÓN DE NOTICIAS (CARRUSEL) -->
     <section id="noticias" class="seccion">
         <div class="contenedor">
-            <h2 class="titulo-seccion">📰 Noticias <span>Destacadas</span></h2>
+            <h2 class="titulo-seccion"><i class="fa-regular fa-newspaper" style="color: var(--primary); margin-right: 10px;"></i>Noticias <span>Destacadas</span></h2>
             <p class="subtitulo-seccion">Entérate de los últimos eventos, sedes y avisos de la liga.</p>
 
             <div class="carousel-wrap">
