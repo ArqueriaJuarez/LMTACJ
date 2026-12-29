@@ -9,7 +9,7 @@ Sitio web oficial estático de la **Liga Municipal de Tiro con Arco de Ciudad Ju
 - **Inicio (`index.html`):** Portada principal, carrusel de noticias, clubes afiliados, acceso a biblioteca, enlaces de interés y pie de página con redes sociales.
 - **Noticias (`noticias.html` y `noticias/`):** Anuncios, sedes y notas relevantes de la temporada.
 - **Atletas (`atletas.html` y `fichas/`):** Tarjetas de presentación estilo escudo y fichas deportivas individuales.
-- **Clubes (`clubes/`):** Páginas de los 7 clubes afiliados (*Avila Archery Club*, *Club Compadres*, *EEDITA*, *I Generation*, *Kokopelli*, *MiKA Archery Club* y *Sweet Spot*).
+- **Clubes (`clubes/`):** Páginas de los 6 clubes afiliados (*Avila Archery Club*, *Club Compadres*, *EEDITA*, *Kokopelli*, *MiKA Archery Club* y *Sweet Spot*).
 - **Biblioteca (`biblioteca.html`):** Reglamentos de World Archery y LMTACJ, Anexo Técnico CONADE 2027 y manuales de formación con opción de ver y descargar.
 - **Misión y Visión (`mision-vision.html`):** Propósito institucional y pilares de la liga.
 - **Registro (`registro.html`):** Formulario de afiliación integrado con JotForm y aviso previo de privacidad.
