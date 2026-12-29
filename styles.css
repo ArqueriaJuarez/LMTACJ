@@ -1982,3 +1982,6 @@ main {
 .club-sede a.club-btn:hover { transform: translateY(-3px); }
 .club-sede a.club-btn--fb { background: #1877f2; color: #fff; }
 .club-sede a.club-btn--gm { background: #fff; color: #020617; }
+
+/* Menú en pantallas medianas */
+@media (min-width: 769px) and (max-width: 1050px) { .navbar { padding-left: 12px; padding-right: 12px; } .logo span { display: none; } .nav-links { gap: 12px; } .nav-links a { font-size: 0.72rem; letter-spacing: 0; margin: 0; } }
