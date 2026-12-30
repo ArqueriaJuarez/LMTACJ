@@ -2002,3 +2002,11 @@ main {
 .filtro-btn { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; padding: 11px 22px; border: 1px solid #38bdf8; border-radius: 50px; background: #020617; color: #f8fafc; font: 700 .85rem 'Montserrat', sans-serif; cursor: pointer; }
 .filtro-btn select { padding: 4px 8px; border: 0; border-radius: 8px; background: #0f172a; color: #38bdf8; font: inherit; cursor: pointer; }
 button.filtro-btn[aria-pressed="true"] { background: #38bdf8; color: #020617; }
+
+/* === MESA DIRECTIVA === */
+.mesa-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.mesa-card { width: 180px; padding: 24px 16px; border: 1px solid rgba(56,189,248,.18); border-radius: 14px; background: #020617; text-align: center; }
+.mesa-foto { display: flex; align-items: center; justify-content: center; width: 120px; height: 120px; margin: 0 auto 16px; border: 3px solid #38bdf8; border-radius: 50%; object-fit: cover; background: #0f172a; color: #38bdf8; font-size: 2rem; font-weight: 800; }
+.mesa-cargo { margin-bottom: 4px; color: #38bdf8; font-size: .72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+.mesa-card h3 { font-size: 1rem; line-height: 1.35; }
+@media (max-width: 500px) { .mesa-grid { gap: 12px; } .mesa-card { width: calc(50% - 6px); padding: 18px 8px; } .mesa-foto { width: 96px; height: 96px; } }
