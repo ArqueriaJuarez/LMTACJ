@@ -90,4 +90,8 @@
     <loc>https://arqueriajuarez.github.io/LMTACJ/calendario.html</loc>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://arqueriajuarez.github.io/LMTACJ/fichas/atleta-guadalupe-sidas.html</loc>
+    <priority>0.75</priority>
+  </url>
 </urlset>
