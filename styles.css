@@ -2004,7 +2004,7 @@ main {
 button.filtro-btn[aria-pressed="true"] { background: #38bdf8; color: #020617; }
 
 /* === MESA DIRECTIVA === */
-.mesa-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.mesa-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; max-width: 600px; margin: 0 auto; }
 .mesa-card { width: 180px; padding: 24px 16px; border: 1px solid rgba(56,189,248,.18); border-radius: 14px; background: #020617; text-align: center; }
 .mesa-foto { display: flex; align-items: center; justify-content: center; width: 120px; height: 120px; margin: 0 auto 16px; border: 3px solid #38bdf8; border-radius: 50%; object-fit: cover; background: #0f172a; color: #38bdf8; font-size: 2rem; font-weight: 800; }
 .mesa-cargo { margin-bottom: 4px; color: #38bdf8; font-size: .72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
